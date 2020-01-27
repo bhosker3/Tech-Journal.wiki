@@ -12,5 +12,5 @@
 
 ### Optional
 * W3M allows you to view the output HTML file within the terminal
-  * "apt-get install w3m
+  * "apt-get install w3m"
   * View the original output file in terminal "w3m /root/Desktop/metagoofil/result.html"
