@@ -1,5 +1,6 @@
 * Checks all NS records for zone transfers
 * Enumerates DNS records for a domain (MX, SOA, NS, A, AAAA, SPF, TXT)
+# Common Commands:
 * Pointer Record lookup on domains
   * Help “dnsrecon”
 * Target a domain
