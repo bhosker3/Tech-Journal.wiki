@@ -1,4 +1,4 @@
 # Ben Hosker's Tech Journal
-## Course Journal
+## Course Journals
 * [[SEC-335-01]]
 
