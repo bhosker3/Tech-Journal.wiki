@@ -7,3 +7,5 @@
   * "metagoofil -h"
 * Extract public pdf, doc, and ppt files from target.com (limited to 200 searches and 5 downloads), save the downloads to "/root/Desktop/metagoofil/" and output results to "/root/Desktop/metagoofil/result.html"
   * “metagoofil -d target.com -t pdf,doc,ppt -l 200 -n 5 -o /root/Desktop/metagoofil/ -f /root/Desktop/metagoofil/result.html
+* Scan for documents from a domain (-d kali.org) that are PDF files (-t pdf), searching 100 results (-l 100), download 25 files (-n 25), saving the downloads to a directory (-o kalipdf), and saving the output to a file (-f kalipdf.html)
+  * metagoofil -d kali.org -t pdf -l 100 -n 25 -o kalipdf -f kalipdf.html
