@@ -3,8 +3,8 @@
 * Pointer Record lookup on domains
   * Help “dnsrecon”
 * Target a domain
-* * “dnsrecon -d chipotle.com”
+  * “dnsrecon -d chipotle.com”
 * Search for Zone Transfers on domain
-* *  “Dnsrecon -d chipotle.com -t axfr”
+  *  “Dnsrecon -d chipotle.com -t axfr”
 * Google enumeration (servers)
-* * “dnsrecon -d chipotle.com -g”
+  * “dnsrecon -d chipotle.com -g”
