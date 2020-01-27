@@ -1,4 +1,5 @@
-* Pulls information like emails, usernames, hostnames/subdomains from a variety of databases
+* gather emails, subdomains, hosts, employee names, open ports and banners from different public sources like search engines, PGP key servers and SHODAN computer database
+
 ### Common Commands: 
 * Help: 
   * "theharvester"
