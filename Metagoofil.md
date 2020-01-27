@@ -9,3 +9,8 @@
   * “metagoofil -d target.com -t pdf,doc,ppt -l 200 -n 5 -o /root/Desktop/metagoofil/ -f /root/Desktop/metagoofil/result.html
 * Scan for documents from a domain (-d kali.org) that are PDF files (-t pdf), searching 100 results (-l 100), download 25 files (-n 25), saving the downloads to a directory (-o kalipdf), and saving the output to a file (-f kalipdf.html)
   * metagoofil -d kali.org -t pdf -l 100 -n 25 -o kalipdf -f kalipdf.html
+
+### Optional
+* W3M allows you to view the output HTML file within the terminal
+  * "apt-get install w3m
+  * View the original output file in terminal "w3m /root/Desktop/metagoofil/result.html"
