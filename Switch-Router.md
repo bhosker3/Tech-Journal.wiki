@@ -3,7 +3,6 @@
   * (config)interface range FastEthernet 0/x-y
 * define the vlan for a 11 ports in the range
   * (config-if-range)switchport access vlan x 
-###
 * turn on routing on multilayer switches
   * (config)ip routing
 * go to vlan interface config mode for vlan 100
