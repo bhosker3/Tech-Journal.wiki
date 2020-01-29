@@ -5,15 +5,21 @@
 
 ### Common Commands
 * Default Scan 
-  * “Nmap 8.8.8.8”
+  * “nmap 8.8.8.8”
 * Scan hosts from a file
-  * “Nmap -iL example.txt”
+  * “nmap -iL example.txt”
 * Determine version of the service a port is running
-  * “Nmap -sV 8.8.8.8”
+  * “nmap -sV 8.8.8.8”
   * -sV, -sV --version-intensity, -sV --version--light, -sV --version-all
 * Enable OS detection, version detection, script scanning
-  * “Nmap 8.8.8.8 -A”
+  * “nmap 8.8.8.8 -A”
 * Port Specification (check cheat sheet)
-  * “Nmap 192.168.1.1 -p 22”
+  * “nmap 192.168.1.1 -p 22”
 * Remote OS detection using TCP/IP
-  * “Nmap 192.168.1.1 -O” 
+  * “nmap 192.168.1.1 -O” 
+* Scan range of hosts using TCP SYN on port 80
+  * "nmap 192.168.4.241,243,246 -PS80"
+* Limited OS detection on range of hosts 
+  * "nmap -O --osscan-limit 192.168.4.241-243"
+* Comprehensive port scan (1-10,000) from hosts within the IP.txt file
+  * "nmap -iL IP.txt -p 1-10000 -sV"
