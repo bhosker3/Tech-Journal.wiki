@@ -1,4 +1,14 @@
 ## Process
+*Configurations
+  * Server-PT: 10.0.0.2
+  * Router 1
+    * Interface 0: 10.0.0.1
+    * Serial Interface: 20.0.0.2
+  * Router 0: 
+    * Interface 0: 30.0.0.1
+    * Serial Interface: 20.0.0.1
+
+
 * Configure Interfaces on Router 1
   * Router>enable
   * Router#configure terminal
@@ -13,7 +23,16 @@
   * R1(config-if)#exit
 * Configure Routing on Router 0
   * R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1
-* configure
+  * Configure Static NAT on Router 1
+  * R1(config)#interface fastEthernet 0/0
+  * R1(config-if)#ip nat inside
+  * R1(config-if)#exit
+  * R1(config)#interface serial 0/0/0
+  * R1(config-if)#ip nat outside
+  * R1(config-if)#exit
+* Create Static Rule on Router 1
+  * R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1 
+
 
 * Configure Interfaces on Router 0
   * Router>enable
