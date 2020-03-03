@@ -21,6 +21,9 @@
   * R1(config-if)#ip address 20.0.0.2 255.0.0.0
   * R1(config-if)#no shutdown
   * R1(config-if)#exit
+* Create Static Rule on Router 1
+  * R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1 
+
 * Configure Routing on Router 0
   * R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1
   * Configure Static NAT on Router 1
@@ -30,8 +33,7 @@
   * R1(config)#interface serial 0/0/0
   * R1(config-if)#ip nat outside
   * R1(config-if)#exit
-* Create Static Rule on Router 1
-  * R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1 
+
 
 
 * Configure Interfaces on Router 0
