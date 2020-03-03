@@ -1,5 +1,5 @@
 ## Process
-*Configurations
+* Configurations
   * Server-PT: 10.0.0.2
   * Router 1
     * Interface 0: 10.0.0.1
